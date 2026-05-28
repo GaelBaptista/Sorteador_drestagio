@@ -1,0 +1,6 @@
+{
+  "name": "Sorteador de Nomes e Prêmios",
+  "description": "Um aplicativo de sorteio elegante e interativo nas cores laranja e preto com animações e efeitos sonoros para sortear nomes e prêmios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
